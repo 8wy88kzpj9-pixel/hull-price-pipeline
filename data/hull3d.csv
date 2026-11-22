@@ -591,7 +591,6 @@ asof,ticker,bars_3d_used,close_3d,hma55_3d,hma55_3d_prev,margin_pct,color,near_f
 2026-11-14,BTCUSD,243,64128.0508,84353.8309,85326.3762,-1.14,red,False,parallel-validation,green,False
 2026-11-20,ACWI,167,142.59,159.1273,159.9275,-0.5,red,False,parallel-validation,red,True
 2026-11-20,AGG,167,96.15,95.0,95.0088,-0.01,red,True,parallel-validation,red,True
-2026-11-20,BTCUSD,243,58798.9805,81514.6552,83106.5755,-1.92,red,False,parallel-validation,red,True
 2026-11-20,DBC,167,29.32,33.3701,33.5037,-0.4,red,False,parallel-validation,green,False
 2026-11-20,EEM,167,53.84,63.588,64.2493,-1.03,red,False,parallel-validation,red,True
 2026-11-20,EFA,167,96.14,104.5029,104.908,-0.39,red,False,parallel-validation,red,True
@@ -629,7 +628,9 @@ asof,ticker,bars_3d_used,close_3d,hma55_3d,hma55_3d_prev,margin_pct,color,near_f
 2026-11-20,XLU,167,42.69,41.4273,41.3276,0.24,green,False,parallel-validation,red,False
 2026-11-20,XLV,167,177.24,182.5259,181.5646,0.53,green,False,parallel-validation,green,True
 2026-11-20,XLY,167,112.46,114.2937,113.985,0.27,green,False,parallel-validation,green,True
+2026-11-21,BTCUSD,243,60094.0898,81153.3256,82737.9138,-1.92,red,False,parallel-validation,red,True
 ,SETBK,0,,,,,,,parallel-validation,green,
+,SETBK,0,,,,,,,parallel-validation,,
 ,SETBK,0,,,,,,,parallel-validation,,
 ,SETBK,0,,,,,,,parallel-validation,,
 ,SETBK,0,,,,,,,parallel-validation,,

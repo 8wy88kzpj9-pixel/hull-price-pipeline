@@ -1,6 +1,6 @@
 {
  "asof": "2026-11-20",
- "generated_utc": "2026-11-21T09:06:36+00:00",
+ "generated_utc": "2026-11-22T14:29:59+00:00",
  "script_version": "2.3",
  "coverage": 0.976,
  "rows": 157,
@@ -105,8 +105,8 @@
   },
   {
    "ticker": "BTCUSD",
-   "close": 57745.6719,
-   "margin_pct": -0.11,
+   "close": 60565.0312,
+   "margin_pct": -0.01,
    "color": "red",
    "near_flip": true
   },
@@ -741,9 +741,9 @@
  "put_call_equity": {
   "value": null,
   "asof": "2019-10-04",
-  "age_days": 2605,
+  "age_days": 2606,
   "series": "cboe_equity",
-  "status": "STALE_2605d_source_is_archive",
+  "status": "STALE_2606d_source_is_archive",
   "w5_avg": null
  }
 }

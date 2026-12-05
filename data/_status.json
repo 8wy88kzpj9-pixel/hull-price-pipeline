@@ -1,30 +1,29 @@
 {
-  "asof": "2026-11-27",
+  "asof": "2026-12-04",
   "coverage": 0.976,
   "rows": 157,
   "missing_tickers": [
     "SETBK"
   ],
-  "run_utc": "2026-11-29T15:25:47+00:00",
+  "run_utc": "2026-12-05T10:02:44+00:00",
   "script_version": "2.3",
   "hull_nulls": [
     "SETBK"
   ],
   "near_flips": [
-    "EWH +0.03",
+    "EWH +0.08",
     "HYG -0.26",
-    "LQD -0.19",
-    "IWD +0.10",
-    "XLF +0.20",
-    "XLU -0.06",
-    "XLRE -0.19",
-    "XLE +0.24",
-    "XLB -0.11",
-    "XLY +0.13",
-    "XBI -0.18",
+    "LQD -0.18",
+    "IWD +0.07",
+    "XLF +0.16",
+    "XLU +0.04",
+    "XLRE -0.12",
+    "XLE +0.12",
+    "XLB -0.04",
+    "XLY +0.22",
+    "XBI +0.01",
     "TLT -0.13",
     "VYM -0.15",
-    "AGG -0.09",
-    "DBC -0.17"
+    "AGG -0.09"
   ]
 }

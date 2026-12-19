@@ -1,210 +1,210 @@
 {
- "asof": "2026-12-11",
- "generated_utc": "2026-12-13T21:19:20+00:00",
+ "asof": "2026-12-18",
+ "generated_utc": "2026-12-19T07:22:00+00:00",
  "script_version": "2.3",
  "coverage": 0.976,
  "rows": 157,
  "hull_weekly": [
   {
    "ticker": "SPY",
-   "close": 705.29,
-   "margin_pct": -0.57,
+   "close": 727.39,
+   "margin_pct": -0.56,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "ACWI",
-   "close": 146.69,
-   "margin_pct": -0.64,
+   "close": 149.01,
+   "margin_pct": -0.65,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "EEM",
-   "close": 57.3,
-   "margin_pct": -1.33,
+   "close": 57.05,
+   "margin_pct": -1.34,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "MCHI",
-   "close": 47.42,
-   "margin_pct": -0.82,
+   "close": 46.41,
+   "margin_pct": -0.86,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "EWZ",
-   "close": 30.24,
-   "margin_pct": -1.42,
+   "close": 29.68,
+   "margin_pct": -1.47,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "INDA",
-   "close": 53.31,
-   "margin_pct": 0.83,
+   "close": 52.92,
+   "margin_pct": 0.85,
    "color": "green",
    "near_flip": false
   },
   {
    "ticker": "EWH",
-   "close": 22.04,
-   "margin_pct": 0.05,
-   "color": "green",
+   "close": 21.41,
+   "margin_pct": -0.05,
+   "color": "red",
    "near_flip": true
   },
   {
    "ticker": "THD",
-   "close": 64.96,
-   "margin_pct": -1.03,
+   "close": 64.18,
+   "margin_pct": -1.07,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "SOXX",
-   "close": 133.75,
-   "margin_pct": -2.88,
+   "close": 148.74,
+   "margin_pct": -2.7,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "XLK",
-   "close": 156.07,
-   "margin_pct": -1.57,
+   "close": 168.27,
+   "margin_pct": -1.47,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "GLD",
-   "close": 340.79,
+   "close": 333.99,
    "margin_pct": -1.04,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "GLTR",
-   "close": 154.36,
-   "margin_pct": -1.67,
+   "close": 151.7,
+   "margin_pct": -1.66,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "HYG",
-   "close": 76.12,
-   "margin_pct": -0.26,
+   "close": 76.04,
+   "margin_pct": -0.27,
    "color": "red",
    "near_flip": true
   },
   {
    "ticker": "LQD",
-   "close": 103.79,
+   "close": 103.2,
    "margin_pct": -0.16,
    "color": "red",
    "near_flip": true
   },
   {
    "ticker": "BTCUSD",
-   "close": 47937.7695,
-   "margin_pct": -1.93,
+   "close": 47155.25,
+   "margin_pct": -2.4,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "EWJ",
-   "close": 87.23,
+   "close": 88.63,
    "margin_pct": -0.73,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "VGK",
-   "close": 84.14,
-   "margin_pct": -0.43,
+   "close": 82.62,
+   "margin_pct": -0.52,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "IWM",
-   "close": 263.25,
-   "margin_pct": -0.81,
+   "close": 266.81,
+   "margin_pct": -0.83,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "IWF",
-   "close": 106.77,
-   "margin_pct": -1.14,
+   "close": 112.81,
+   "margin_pct": -1.04,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "IWD",
-   "close": 248.58,
-   "margin_pct": -0.05,
+   "close": 250.43,
+   "margin_pct": -0.13,
    "color": "red",
    "near_flip": true
   },
   {
    "ticker": "XLC",
-   "close": 110.98,
-   "margin_pct": -0.2,
-   "color": "red",
-   "near_flip": true
-  },
-  {
-   "ticker": "XLF",
-   "close": 54.31,
-   "margin_pct": 0.01,
+   "close": 113.99,
+   "margin_pct": 0.03,
    "color": "green",
    "near_flip": true
   },
   {
+   "ticker": "XLF",
+   "close": 54.91,
+   "margin_pct": -0.09,
+   "color": "red",
+   "near_flip": true
+  },
+  {
    "ticker": "XLV",
-   "close": 179.46,
-   "margin_pct": 0.8,
+   "close": 178.04,
+   "margin_pct": 0.63,
    "color": "green",
    "near_flip": false
   },
   {
    "ticker": "XLU",
-   "close": 41.81,
+   "close": 42.97,
    "margin_pct": -0.04,
    "color": "red",
    "near_flip": true
   },
   {
    "ticker": "XLRE",
-   "close": 43.57,
-   "margin_pct": -0.11,
+   "close": 44.3,
+   "margin_pct": -0.07,
    "color": "red",
    "near_flip": true
   },
   {
    "ticker": "XLE",
-   "close": 58.82,
-   "margin_pct": -0.12,
+   "close": 60.05,
+   "margin_pct": -0.24,
    "color": "red",
    "near_flip": true
   },
   {
    "ticker": "XLB",
-   "close": 49.86,
-   "margin_pct": -0.12,
+   "close": 48.96,
+   "margin_pct": -0.24,
    "color": "red",
    "near_flip": true
   },
   {
    "ticker": "XLY",
-   "close": 115.27,
-   "margin_pct": 0.19,
+   "close": 117.67,
+   "margin_pct": 0.2,
    "color": "green",
    "near_flip": true
   },
   {
    "ticker": "GSPC",
-   "close": 7066.1699,
-   "margin_pct": -0.58,
+   "close": 7301.3301,
+   "margin_pct": -0.57,
    "color": "red",
    "near_flip": false
   },
@@ -217,78 +217,78 @@
   },
   {
    "ticker": "URTH",
-   "close": 192.16,
-   "margin_pct": -0.55,
+   "close": 195.71,
+   "margin_pct": -0.56,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "EFA",
-   "close": 98.44,
-   "margin_pct": -0.51,
+   "close": 97.66,
+   "margin_pct": -0.57,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "XLP",
-   "close": 89.28,
-   "margin_pct": 0.61,
+   "close": 89.14,
+   "margin_pct": 0.52,
    "color": "green",
    "near_flip": false
   },
   {
    "ticker": "XLI",
-   "close": 163.53,
-   "margin_pct": -0.67,
+   "close": 165.98,
+   "margin_pct": -0.63,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "XBI",
-   "close": 156.33,
-   "margin_pct": 0.01,
+   "close": 158.43,
+   "margin_pct": 0.03,
    "color": "green",
    "near_flip": true
   },
   {
    "ticker": "UUP",
-   "close": 30.17,
-   "margin_pct": 0.42,
+   "close": 30.49,
+   "margin_pct": 0.47,
    "color": "green",
    "near_flip": false
   },
   {
    "ticker": "TLT",
-   "close": 81.78,
-   "margin_pct": -0.09,
+   "close": 80.34,
+   "margin_pct": -0.1,
    "color": "red",
    "near_flip": true
   },
   {
    "ticker": "VYM",
-   "close": 156.12,
-   "margin_pct": -0.22,
+   "close": 157.88,
+   "margin_pct": -0.25,
    "color": "red",
    "near_flip": true
   },
   {
    "ticker": "IAI",
-   "close": 168.42,
-   "margin_pct": -0.69,
+   "close": 170.55,
+   "margin_pct": -0.73,
    "color": "red",
    "near_flip": false
   },
   {
    "ticker": "AGG",
-   "close": 96.19,
+   "close": 95.54,
    "margin_pct": -0.07,
    "color": "red",
    "near_flip": true
   },
   {
    "ticker": "DBC",
-   "close": 28.73,
-   "margin_pct": -0.5,
+   "close": 29.17,
+   "margin_pct": -0.59,
    "color": "red",
    "near_flip": false
   }
@@ -296,7 +296,7 @@
  "hull3d": [
   {
    "ticker": "SPY",
-   "margin_pct": -0.57,
+   "margin_pct": -0.62,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -305,7 +305,7 @@
   },
   {
    "ticker": "ACWI",
-   "margin_pct": -0.58,
+   "margin_pct": -0.66,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -314,78 +314,6 @@
   },
   {
    "ticker": "EEM",
-   "margin_pct": -0.96,
-   "color": "red",
-   "near_flip": false,
-   "weekly_color": "red",
-   "agree": true,
-   "est_flag": "parallel-validation"
-  },
-  {
-   "ticker": "MCHI",
-   "margin_pct": -0.86,
-   "color": "red",
-   "near_flip": false,
-   "weekly_color": "red",
-   "agree": true,
-   "est_flag": "parallel-validation"
-  },
-  {
-   "ticker": "EWZ",
-   "margin_pct": -1.48,
-   "color": "red",
-   "near_flip": false,
-   "weekly_color": "red",
-   "agree": true,
-   "est_flag": "parallel-validation"
-  },
-  {
-   "ticker": "INDA",
-   "margin_pct": 0.78,
-   "color": "green",
-   "near_flip": false,
-   "weekly_color": "green",
-   "agree": true,
-   "est_flag": "parallel-validation"
-  },
-  {
-   "ticker": "EWH",
-   "margin_pct": -0.04,
-   "color": "red",
-   "near_flip": true,
-   "weekly_color": "green",
-   "agree": false,
-   "est_flag": "parallel-validation"
-  },
-  {
-   "ticker": "THD",
-   "margin_pct": -0.75,
-   "color": "red",
-   "near_flip": false,
-   "weekly_color": "red",
-   "agree": true,
-   "est_flag": "parallel-validation"
-  },
-  {
-   "ticker": "SOXX",
-   "margin_pct": -2.06,
-   "color": "red",
-   "near_flip": false,
-   "weekly_color": "red",
-   "agree": true,
-   "est_flag": "parallel-validation"
-  },
-  {
-   "ticker": "XLK",
-   "margin_pct": -1.4,
-   "color": "red",
-   "near_flip": false,
-   "weekly_color": "red",
-   "agree": true,
-   "est_flag": "parallel-validation"
-  },
-  {
-   "ticker": "GLD",
    "margin_pct": -1.11,
    "color": "red",
    "near_flip": false,
@@ -394,8 +322,80 @@
    "est_flag": "parallel-validation"
   },
   {
+   "ticker": "MCHI",
+   "margin_pct": -0.9,
+   "color": "red",
+   "near_flip": false,
+   "weekly_color": "red",
+   "agree": true,
+   "est_flag": "parallel-validation"
+  },
+  {
+   "ticker": "EWZ",
+   "margin_pct": -1.66,
+   "color": "red",
+   "near_flip": false,
+   "weekly_color": "red",
+   "agree": true,
+   "est_flag": "parallel-validation"
+  },
+  {
+   "ticker": "INDA",
+   "margin_pct": 0.73,
+   "color": "green",
+   "near_flip": false,
+   "weekly_color": "green",
+   "agree": true,
+   "est_flag": "parallel-validation"
+  },
+  {
+   "ticker": "EWH",
+   "margin_pct": -0.26,
+   "color": "red",
+   "near_flip": false,
+   "weekly_color": "red",
+   "agree": true,
+   "est_flag": "parallel-validation"
+  },
+  {
+   "ticker": "THD",
+   "margin_pct": -0.86,
+   "color": "red",
+   "near_flip": false,
+   "weekly_color": "red",
+   "agree": true,
+   "est_flag": "parallel-validation"
+  },
+  {
+   "ticker": "SOXX",
+   "margin_pct": -1.88,
+   "color": "red",
+   "near_flip": false,
+   "weekly_color": "red",
+   "agree": true,
+   "est_flag": "parallel-validation"
+  },
+  {
+   "ticker": "XLK",
+   "margin_pct": -1.33,
+   "color": "red",
+   "near_flip": false,
+   "weekly_color": "red",
+   "agree": true,
+   "est_flag": "parallel-validation"
+  },
+  {
+   "ticker": "GLD",
+   "margin_pct": -1.08,
+   "color": "red",
+   "near_flip": false,
+   "weekly_color": "red",
+   "agree": true,
+   "est_flag": "parallel-validation"
+  },
+  {
    "ticker": "GLTR",
-   "margin_pct": -1.62,
+   "margin_pct": -1.58,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -404,16 +404,7 @@
   },
   {
    "ticker": "HYG",
-   "margin_pct": -0.18,
-   "color": "red",
-   "near_flip": false,
-   "weekly_color": "red",
-   "agree": true,
-   "est_flag": "parallel-validation"
-  },
-  {
-   "ticker": "LQD",
-   "margin_pct": -0.02,
+   "margin_pct": -0.17,
    "color": "red",
    "near_flip": true,
    "weekly_color": "red",
@@ -421,8 +412,17 @@
    "est_flag": "parallel-validation"
   },
   {
+   "ticker": "LQD",
+   "margin_pct": 0.01,
+   "color": "green",
+   "near_flip": true,
+   "weekly_color": "red",
+   "agree": false,
+   "est_flag": "parallel-validation"
+  },
+  {
    "ticker": "BTCUSD",
-   "margin_pct": -3.97,
+   "margin_pct": -4.28,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -431,7 +431,7 @@
   },
   {
    "ticker": "EWJ",
-   "margin_pct": -0.7,
+   "margin_pct": -0.74,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -440,7 +440,7 @@
   },
   {
    "ticker": "VGK",
-   "margin_pct": -0.39,
+   "margin_pct": -0.5,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -449,7 +449,7 @@
   },
   {
    "ticker": "IWM",
-   "margin_pct": -0.54,
+   "margin_pct": -0.57,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -458,7 +458,7 @@
   },
   {
    "ticker": "IWF",
-   "margin_pct": -0.99,
+   "margin_pct": -0.96,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -467,7 +467,7 @@
   },
   {
    "ticker": "IWD",
-   "margin_pct": -0.18,
+   "margin_pct": -0.3,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -476,34 +476,34 @@
   },
   {
    "ticker": "XLC",
-   "margin_pct": 0.0,
+   "margin_pct": 0.09,
    "color": "green",
    "near_flip": true,
-   "weekly_color": "red",
-   "agree": false,
+   "weekly_color": "green",
+   "agree": true,
    "est_flag": "parallel-validation"
   },
   {
    "ticker": "XLF",
-   "margin_pct": -0.21,
+   "margin_pct": -0.33,
    "color": "red",
    "near_flip": false,
-   "weekly_color": "green",
-   "agree": false,
+   "weekly_color": "red",
+   "agree": true,
    "est_flag": "parallel-validation"
   },
   {
    "ticker": "XLV",
-   "margin_pct": 0.23,
+   "margin_pct": 0.04,
    "color": "green",
-   "near_flip": false,
+   "near_flip": true,
    "weekly_color": "green",
    "agree": true,
    "est_flag": "parallel-validation"
   },
   {
    "ticker": "XLU",
-   "margin_pct": 0.3,
+   "margin_pct": 0.24,
    "color": "green",
    "near_flip": false,
    "weekly_color": "red",
@@ -512,16 +512,16 @@
   },
   {
    "ticker": "XLRE",
-   "margin_pct": 0.14,
+   "margin_pct": 0.18,
    "color": "green",
-   "near_flip": true,
+   "near_flip": false,
    "weekly_color": "red",
    "agree": false,
    "est_flag": "parallel-validation"
   },
   {
    "ticker": "XLE",
-   "margin_pct": -0.56,
+   "margin_pct": -0.66,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -530,25 +530,25 @@
   },
   {
    "ticker": "XLB",
-   "margin_pct": -0.1,
+   "margin_pct": -0.29,
    "color": "red",
-   "near_flip": true,
+   "near_flip": false,
    "weekly_color": "red",
    "agree": true,
    "est_flag": "parallel-validation"
   },
   {
    "ticker": "XLY",
-   "margin_pct": 0.25,
+   "margin_pct": 0.14,
    "color": "green",
-   "near_flip": false,
+   "near_flip": true,
    "weekly_color": "green",
    "agree": true,
    "est_flag": "parallel-validation"
   },
   {
    "ticker": "GSPC",
-   "margin_pct": -0.58,
+   "margin_pct": -0.62,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -566,7 +566,7 @@
   },
   {
    "ticker": "URTH",
-   "margin_pct": -0.54,
+   "margin_pct": -0.61,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -575,7 +575,7 @@
   },
   {
    "ticker": "EFA",
-   "margin_pct": -0.47,
+   "margin_pct": -0.58,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -584,7 +584,7 @@
   },
   {
    "ticker": "XLP",
-   "margin_pct": 0.49,
+   "margin_pct": 0.33,
    "color": "green",
    "near_flip": false,
    "weekly_color": "green",
@@ -602,7 +602,7 @@
   },
   {
    "ticker": "XBI",
-   "margin_pct": -0.07,
+   "margin_pct": -0.01,
    "color": "red",
    "near_flip": true,
    "weekly_color": "green",
@@ -611,7 +611,7 @@
   },
   {
    "ticker": "UUP",
-   "margin_pct": 0.37,
+   "margin_pct": 0.41,
    "color": "green",
    "near_flip": false,
    "weekly_color": "green",
@@ -620,7 +620,7 @@
   },
   {
    "ticker": "TLT",
-   "margin_pct": 0.09,
+   "margin_pct": 0.13,
    "color": "green",
    "near_flip": true,
    "weekly_color": "red",
@@ -629,7 +629,7 @@
   },
   {
    "ticker": "VYM",
-   "margin_pct": -0.2,
+   "margin_pct": -0.27,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -638,7 +638,7 @@
   },
   {
    "ticker": "IAI",
-   "margin_pct": -0.64,
+   "margin_pct": -0.69,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -647,7 +647,7 @@
   },
   {
    "ticker": "AGG",
-   "margin_pct": 0.01,
+   "margin_pct": 0.03,
    "color": "green",
    "near_flip": true,
    "weekly_color": "red",
@@ -656,7 +656,7 @@
   },
   {
    "ticker": "DBC",
-   "margin_pct": -0.87,
+   "margin_pct": -0.91,
    "color": "red",
    "near_flip": false,
    "weekly_color": "red",
@@ -667,21 +667,21 @@
  "vol": [
   {
    "index": "VIX",
-   "close": 23.25,
-   "pct_52w": 85.7,
-   "asof": "2026-12-11"
+   "close": 17.39,
+   "pct_52w": 48.4,
+   "asof": "2026-12-18"
   },
   {
    "index": "VXN",
-   "close": 31.02,
-   "pct_52w": 92.9,
-   "asof": "2026-12-11"
+   "close": 23.53,
+   "pct_52w": 43.3,
+   "asof": "2026-12-18"
   },
   {
    "index": "GVZ",
-   "close": 29.47,
-   "pct_52w": 73.4,
-   "asof": "2026-12-11"
+   "close": 27.12,
+   "pct_52w": 56.0,
+   "asof": "2026-12-18"
   },
   {
    "index": "RVX",
@@ -691,9 +691,9 @@
   },
   {
    "index": "OVX",
-   "close": 40.02,
-   "pct_52w": 9.9,
-   "asof": "2026-12-11"
+   "close": 37.86,
+   "pct_52w": 7.1,
+   "asof": "2026-12-18"
   },
   {
    "index": "VXEEM",
@@ -703,9 +703,9 @@
   },
   {
    "index": "VXFXI",
-   "close": 25.22,
-   "pct_52w": 54.4,
-   "asof": "2026-12-11"
+   "close": 22.75,
+   "pct_52w": 25.4,
+   "asof": "2026-12-18"
   },
   {
    "index": "VXEWZ",
@@ -721,29 +721,29 @@
   },
   {
    "index": "VXHYG",
-   "close": 7.16,
-   "pct_52w": 63.1,
-   "asof": "2026-12-11"
+   "close": 5.77,
+   "pct_52w": 29.0,
+   "asof": "2026-12-18"
   },
   {
    "index": "VVIX",
-   "close": 106.25,
-   "pct_52w": 75.8,
-   "asof": "2026-12-11"
+   "close": 87.58,
+   "pct_52w": 15.1,
+   "asof": "2026-12-18"
   },
   {
    "index": "SKEW",
-   "close": 140.92,
-   "pct_52w": 22.6,
-   "asof": "2026-12-11"
+   "close": 147.39,
+   "pct_52w": 69.0,
+   "asof": "2026-12-18"
   }
  ],
  "put_call_equity": {
   "value": null,
   "asof": "2019-10-04",
-  "age_days": 2627,
+  "age_days": 2633,
   "series": "cboe_equity",
-  "status": "STALE_2627d_source_is_archive",
+  "status": "STALE_2633d_source_is_archive",
   "w5_avg": null
  }
 }
